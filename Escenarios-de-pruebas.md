@@ -131,3 +131,22 @@
 * Se valida el mensaje de error exigiendo un nombre para el tag -> **Then**  
 
 **Funcionalidad asociada:** F004
+
+### Escenario de prueba (E009)
+
+**Nombre:** Como usuario administrador creo un nuevo internal tag con categoría interna **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Tags -> **When** 
+* Se da clic en el botón de create a New tag -> **And** 
+* Se ingresa una cadena de texto al nombre del Tag inicializando con # -> **And** 
+* Se ingresa una cadena de texto a la descripción del Tag -> **And** 
+* Se ingresa una cadena de texto correspondiente al color en hexadecimal -> **And** 
+* Se da clic el botón save -> **And** 
+* Se da clic en el botón de Tags -> **And** 
+* Se da clic en el botón de Internal tags -> **And** 
+* Se valida que el tag este creado en la lista de internal tags -> **Then**   
+
+**Funcionalidad asociada:** F004
