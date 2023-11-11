@@ -52,10 +52,26 @@
 * Se da clic en el botón de New Post -> And 
 * Se ingresa una cadena de texto al título del post -> And 
 * Se ingresa un texto al contenido del post -> And 
-* Se da click en el publish-> And 
-* Se da click en Continue, final review -> And 
-* Se da click en Publish post, right now -> And 
-* Se da click en published -> And 
+* Se da clic en el publish-> And 
+* Se da clic en Continue, final review -> And 
+* Se da clic en Publish post, right now -> And 
+* Se da clic en published -> And 
 * Se valida que el post este creado en la lista de post publicados -> Then 
+
+**Funcionalidad asociada:** F003
+
+### Escenario de prueba (E005)
+
+**Nombre:** Como usuario administrador creo un nuevo borrador de post para el sitio web **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Posts -> **when** 
+* Se da clic en el botón de New Post -> **And** 
+* Se ingresa una cadena de texto al título del post -> **And** 
+* Se ingresa un texto al contenido del post -> **And** 
+* Se da click en el botón de Posts-> **And** 
+* Se espera que aparezca el borrador del post en el listado de posts categoría Draft -> **Then**
 
 **Funcionalidad asociada:** F003
