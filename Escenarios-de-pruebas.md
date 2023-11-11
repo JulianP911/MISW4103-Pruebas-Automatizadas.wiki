@@ -274,3 +274,36 @@
 * Se valida que el tag que ha sido creado previamente se le ha modificado el titulo -> **Then**		 
 
 **Funcionalidad asociada:** F008
+
+### Escenario de prueba (E017)
+
+**Nombre:** Como usuario administrador edito un member creado previamente **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de un member -> **And** 
+* Se da clic en el botón de Members-> **When** 
+* Se selecciona el member que ha sido creado previamente -> **And** 
+* Se ingresa una nueva cadena de texto al campo del correo del member -> **And** 
+* Se da clic en el botón Save -> **And** 
+* Se da clic en el botón de Members -> **And** 
+* Se valida que el member que ha sido creado previamente se le ha modificado el correo -> Then 	 
+
+**Funcionalidad asociada:** F009
+
+### Escenario de prueba (E018)
+
+**Nombre:** Como usuario administrador edito una page creada previamente de mis borradores **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de una page -> **And** 
+* Se da clic en el botón de Pages -> **When** 
+* Se selecciona la page que ha sido creada previamente -> **And** 
+* Se ingresa una nueva cadena de texto al campo del nombre de page -> **And** 
+* Se da clic en el botón Pages para regresar al listado -> **And** 
+* Se valida que la page que ha sido creada previamente se le ha modificado el titulo -> **Then** 
+
+**Funcionalidad asociada:** F010
