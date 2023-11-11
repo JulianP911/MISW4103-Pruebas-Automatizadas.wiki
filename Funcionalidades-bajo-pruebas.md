@@ -6,4 +6,6 @@
 | F002          | Recuperación de contraseña del usuario tipo administrador |
 | F003          | Escribir un nuevo post para la página web del usuario administrador |
 | F004          | Crear tags para ser asociados a los posts creados por el usuario administrador |
+| F005          | Crear members para suscribirlos al contenido publicado en el sitio web del usuario administrador |
+
 
