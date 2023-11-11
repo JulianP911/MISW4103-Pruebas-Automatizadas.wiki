@@ -331,7 +331,7 @@
 
 ### Escenario de prueba (E020)
 
-**Nombre:**  **(caso positivo)**
+**Nombre:** Como usuario administrador elimino un post **(caso positivo)**
 
 **Pasos de ejecución:**
 
