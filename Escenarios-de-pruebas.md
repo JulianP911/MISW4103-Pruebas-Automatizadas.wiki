@@ -72,6 +72,27 @@
 * Se ingresa una cadena de texto al título del post -> **And** 
 * Se ingresa un texto al contenido del post -> **And** 
 * Se da click en el botón de Posts-> **And** 
-* Se espera que aparezca el borrador del post en el listado de posts categoría Draft -> **Then**
+* Se espera que aparezca el borrador del post en el listado de posts categoría Drafts -> **Then**
+
+**Funcionalidad asociada:** F003
+
+### Escenario de prueba (E006)
+
+**Nombre:** Como usuario administrador creo un nuevo post con publicación programada **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given**
+* Se da clic en el botón de Posts -> **When** 
+* Se da clic en el botón de New Post -> **And** 
+* Se ingresa una cadena de texto al título del post -> **And** 
+* Se ingresa un texto al contenido del post -> **And** 
+* Se selecciona el botón de publicar -> **And** 
+* Se da clic en el dropdown de Schedule for later -> **And** 
+* Se ingresa en el campo de fecha de publicación una hora futura -> **And** 
+* Se de clic en el botón Continue, final review -> **And** 
+* Se da clic en el botón Publish post -> **And** 
+* Se da clic en el botón de Posts -> **And** 
+* Se espera que aparezca el post programado en el listado de posts categoría Schedule-> Then
 
 **Funcionalidad asociada:** F003
