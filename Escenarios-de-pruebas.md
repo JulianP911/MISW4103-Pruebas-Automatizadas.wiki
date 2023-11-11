@@ -115,3 +115,19 @@
 * Se valida que el tag este creado en la lista de tags -> **Then** 
 
 **Funcionalidad asociada:** F004
+
+### Escenario de prueba (E008)
+
+**Nombre:** Como usuario administrador creo un nuevo tag **(caso negativo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Tags -> **When** 
+* Se da clic en el botón de New Tag -> **And** 
+* Se ingresa una cadena de texto a la descripción del Tag -> **And** 
+* Se ingresa una cadena de texto correspondiente al color en hexadecimal -> **And** 
+* Se da clic el botón Save -> **And** 
+* Se valida el mensaje de error exigiendo un nombre para el tag -> **Then**  
+
+**Funcionalidad asociada:** F004
