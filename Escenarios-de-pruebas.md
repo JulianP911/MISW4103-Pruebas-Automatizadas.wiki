@@ -150,3 +150,38 @@
 * Se valida que el tag este creado en la lista de internal tags -> **Then**   
 
 **Funcionalidad asociada:** F004
+
+### Escenario de prueba (E010)
+
+**Nombre:** Como usuario administrador creo un nuevo member para suscribirlo al contenido del sitio web **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Members -> **When** 
+* Se da clic en el botón de New Member -> **And** 
+* Se ingresa una cadena de texto al campo nombre del member -> **And** 
+* Se ingresa una cadena de texto al campo email que sea valido -> **And** 
+* Se ingresa un texto en el campo nota del member -> **And** 
+* Se da clic el botón Save -> **And** 
+* Se da clic en el botón de Members -> **And** 
+* Se valida que el member este creado en la lista de members -> **Then** 
+
+**Funcionalidad asociada:** F005
+
+### Escenario de prueba (E011)
+
+**Nombre:** Como usuario administrador creo un nuevo member para suscribirlo al contenido del sitio web **(caso negativo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> Given 
+* Se da clic en el botón de Members -> When 
+* Se da clic en el botón de New Member -> And 
+* Se ingresa una cadena de texto al campo nombre del member -> **And** 
+* Se ingresa una cadena de texto al campo email que sea invalido -> **And** 
+* Se ingresa un texto en el campo nota del member -> **And**  
+* Se da clic el botón Save -> **And** 
+* Se valida el mensaje de error exigiendo un correo para el member -> **Then** 
+
+**Funcionalidad asociada:** F005
