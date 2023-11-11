@@ -257,3 +257,20 @@
 * Se valida que el post que ha sido creado previamente se le ha modificado el titulo -> **Then**	 
 
 **Funcionalidad asociada:** F007
+
+### Escenario de prueba (E016)
+
+**Nombre:** Como usuario administrador edito un tag creado previamente **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de un tag -> **And** 
+* Se da clic en el botón de Tags -> **When** 
+* Se selecciona el tag que ha sido creado previamente -> **And** 
+* Se ingresa una nueva cadena de texto al campo del nombre del tag -> **And** 
+* Se da clic en el botón Save -> **And** 
+* Se da clic en el botón Tags para regresar al listado -> **And** 
+* Se valida que el tag que ha sido creado previamente se le ha modificado el titulo -> **Then**		 
+
+**Funcionalidad asociada:** F008
