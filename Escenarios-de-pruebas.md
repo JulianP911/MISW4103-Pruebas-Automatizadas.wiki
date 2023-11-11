@@ -72,7 +72,7 @@
 * Se ingresa una cadena de texto al título del post -> **And** 
 * Se ingresa un texto al contenido del post -> **And** 
 * Se da click en el botón de Posts-> **And** 
-* Se espera que aparezca el borrador del post en el listado de posts categoría Drafts -> **Then**
+* Se valida que aparezca el borrador del post en el listado de posts categoría Drafts -> **Then**
 
 **Funcionalidad asociada:** F003
 
@@ -93,6 +93,25 @@
 * Se de clic en el botón Continue, final review -> **And** 
 * Se da clic en el botón Publish post -> **And** 
 * Se da clic en el botón de Posts -> **And** 
-* Se espera que aparezca el post programado en el listado de posts categoría Schedule-> Then
+* Se valida que aparezca el post programado en el listado de posts categoría Schedule -> **Then**
 
 **Funcionalidad asociada:** F003
+
+### Escenario de prueba (E007)
+
+**Nombre:** Como usuario administrador creo un nuevo tag **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Tags -> **When** 
+* Se da clic en el botón de New Tag -> **And** 
+* Se ingresa una cadena de texto al nombre del Tag -> **And** 
+* Se ingresa un texto a la descripción del Tag -> **And** 
+* Se ingresa una cadena de texto correspondiente al color en hexadecimal -> **And** 
+* Se da click el botón Save -> **And** 
+* Se da click en el botón de Tags -> **And** 
+* Se da click en el botón de Published tags -> **And** 
+* Se valida que el tag este creado en la lista de tags -> **Then** 
+
+**Funcionalidad asociada:** F004
