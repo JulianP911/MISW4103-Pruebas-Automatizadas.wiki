@@ -185,3 +185,58 @@
 * Se valida el mensaje de error exigiendo un correo para el member -> **Then** 
 
 **Funcionalidad asociada:** F005
+
+### Escenario de prueba (E012)
+
+**Nombre:** Como usuario administrador creo una nueva page para publicarla en el sitio web **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given**
+* Se da clic en el botón de Pages -> **When**
+* Se da clic en el botón de New Page -> **And**
+* Se ingresa una cadena de texto al título de la page -> **And**
+* Se ingresa un texto al contenido de la page -> **And**
+* Se da click en el Publish-> **And**
+* Se da click en Continue, final review -> **And**
+* Se da click en Publish page, right now -> **And**
+* Se da click en Pages -> **And**
+* Se valida que la page este creada en la lista de pages -> **Then**
+
+**Funcionalidad asociada:** F006
+
+### Escenario de prueba (E013)
+
+**Nombre:** Como usuario administrador creo un nuevo borrador de page para el sitio web **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Pages -> **When** 
+* Se da clic en el botón de New Page -> **And** 
+* Se ingresa una cadena de texto al título del page -> **And** 
+* Se ingresa un texto al contenido del page -> And 
+* Se da clic en el botón para regresar a la sección pages -> And 
+* Se valida que la page este en la lista de pages como drafted -> Then 
+
+**Funcionalidad asociada:** F006
+
+### Escenario de prueba (E014)
+
+**Nombre:** Como usuario administrador creo una nueva page con publicación programada **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se da clic en el botón de Pages -> **When** 
+* Se da clic en el botón de New Page -> **And** 
+* Se ingresa una cadena de texto al título del page -> **And** 
+* Se ingresa un texto al contenido del page -> **And** 
+* Se da click en el botón de Publish -> **And** 
+* Se da clic en el dropdown de Schedule for later -> **And** 
+* Se ingresa en el campo de fecha de publicación una hora futura -> **And** 
+* Se de clic en el botón Continue, final review -> **And** 
+* Se da clic en el botón Publish page -> **And** 
+* Se valida que la page este en la lista de pages como scheduled -> **Then**
+
+**Funcionalidad asociada:** F006
