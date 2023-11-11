@@ -16,7 +16,7 @@
 
 ### Escenario de prueba (E002)
 
-**Nombre:** Como usuario administrador realizo el inicio sesión en Ghost **(caso negativo) **
+**Nombre:** Como usuario administrador realizo el inicio sesión en Ghost **(caso negativo)**
 
 **Pasos de ejecución:**
 
