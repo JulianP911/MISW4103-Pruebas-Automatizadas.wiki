@@ -307,3 +307,41 @@
 * Se valida que la page que ha sido creada previamente se le ha modificado el titulo -> **Then** 
 
 **Funcionalidad asociada:** F010
+
+### Escenario de prueba (E019)
+
+**Nombre:** Como usuario administrador asigno un tag a un post que ya se encuentra publicado en el sitio web **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información válida -> **Given** 
+* Se realiza la creación y publicación de un post -> **And** 
+* Se realiza la creación de un tag -> **And** 
+* Se da clic en el botón de Posts -> **when** 
+* Se selecciona el post que ha sido creado previamente -> **And** 
+* se da clic en el botón de Post settings -> **And** 
+* Se selecciona el tag creado previamente por medio del dropdown correspondiente a Tags -> **And** 
+* Se da clic en el botón Update -> **And** 
+* Se da clic en el botón Posts para regresar al listado -> **And** 
+* Se da click en el botón de filtro All tags -> **And** 
+* Se selecciona el tag que se le ha asignado al post -> **And** 
+* Se verifica que al filtrar aparezca el post al cual se le asigno el tag -> **Then**
+
+**Funcionalidad asociada:** F004
+
+### Escenario de prueba (E020)
+
+**Nombre:**  **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de un post -> **And** 
+* Se da clic en el botón de Posts -> **When** 
+* Se selecciona el post previamente creado -> **And**
+* se da clic en el botón de Post settings -> **And** 
+* Se da clic en el botón de Delete post -> **And**
+* Se da clic en el botón de Delete de confirmación -> **And** 
+* Se valida que el listado de posts el post que ha sido eliminado no se encuentre -> Then 
+
+**Funcionalidad asociada:** F007
