@@ -27,3 +27,16 @@
 * Se valida el mensaje de error -> **Then**
 
 **Funcionalidad asociada:** F001
+
+### Escenario de prueba (E003)
+
+**Nombre:** Como usuario administrador restablezco la contraseña de mi usuario **(caso negativo)**
+
+**Pasos de ejecución:**
+
+* Se ingresa a la página correspondiente a login -> **Given** 
+* Se ingresa un correo no existente en base de datos -> **When** 
+* Se da clic en el botón de olvide contraseña -> **And** 
+* Se valida el mensaje de error -> **Then**
+
+**Funcionalidad asociada:** F002
