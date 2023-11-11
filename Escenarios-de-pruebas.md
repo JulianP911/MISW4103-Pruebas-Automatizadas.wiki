@@ -240,3 +240,20 @@
 * Se valida que la page este en la lista de pages como scheduled -> **Then**
 
 **Funcionalidad asociada:** F006
+
+### Escenario de prueba (E015)
+
+**Nombre:** Como usuario administrador edito un post creado previamente de mis borradores **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de un post -> **And** 
+* Se da clic en el botón de Posts -> **When** 
+* Se selecciona el post que ha sido creado previamente -> **And** 
+* Se ingresa una nueva cadena de texto al título del post -> **And** 
+* Se da clic en el botón Posts para regresar al listado -> **And** 
+* Se da clic en el botón Drafts -> **And** 
+* Se valida que el post que ha sido creado previamente se le ha modificado el titulo -> **Then**	 
+
+**Funcionalidad asociada:** F007
