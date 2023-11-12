@@ -15,6 +15,7 @@
 **Funcionalidad asociada:** F001
 
 **Definición del escenario en Kraken:** 1_loginSuccess.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E002)
@@ -32,6 +33,7 @@
 **Funcionalidad asociada:** F001
 
 **Definición del escenario en Kraken:** 2_loginFailure.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E003)
@@ -48,6 +50,7 @@
 **Funcionalidad asociada:** F002
 
 **Definición del escenario en Kraken:** 3_loginForgotFailure.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E004)
@@ -70,6 +73,7 @@
 **Funcionalidad asociada:** F003
 
 **Definición del escenario en Kraken:** 12_postPublished.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E005)
@@ -88,7 +92,8 @@
 
 **Funcionalidad asociada:** F003
 
-**Definición del escenario en Kraken:** 11_postDraf.feature
+**Definición del escenario en Kraken:** 11_postDraft.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E006)
@@ -113,6 +118,7 @@
 **Funcionalidad asociada:** F003
 
 **Definición del escenario en Kraken:** 13_postScheduled.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E007)
@@ -135,6 +141,7 @@
 **Funcionalidad asociada:** F004
 
 **Definición del escenario en Kraken:** 17_tagSuccess.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E008)
@@ -154,6 +161,7 @@
 **Funcionalidad asociada:** F004
 
 **Definición del escenario en Kraken:** 18_tagFailure.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E009)
@@ -176,6 +184,7 @@
 **Funcionalidad asociada:** F004
 
 **Definición del escenario en Kraken:** 17_tagSuccess.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E010)
@@ -197,6 +206,7 @@
 **Funcionalidad asociada:** F005
 
 **Definición del escenario en Kraken:** 6_memberSuccess.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E011)
@@ -217,6 +227,7 @@
 **Funcionalidad asociada:** F005
 
 **Definición del escenario en Kraken:** 5_memberFailure.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E012)
@@ -239,6 +250,7 @@
 **Funcionalidad asociada:** F006
 
 **Definición del escenario en Kraken:** 8_pagePublished.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E013)
@@ -258,6 +270,7 @@
 **Funcionalidad asociada:** F006
 
 **Definición del escenario en Kraken:** 7_pageDraft.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E014)
@@ -281,6 +294,7 @@
 **Funcionalidad asociada:** F006
 
 **Definición del escenario en Kraken:** 9_pageScheduled.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E015)
@@ -301,6 +315,7 @@
 **Funcionalidad asociada:** F007
 
 **Definición del escenario en Kraken:** 14_postEdited.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E016)
@@ -321,6 +336,7 @@
 **Funcionalidad asociada:** F008
 
 **Definición del escenario en Kraken:** 19_tagEdited.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E017)
@@ -341,6 +357,7 @@
 **Funcionalidad asociada:** F009
 
 **Definición del escenario en Kraken:** 6_memberEdited.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E018)
@@ -360,6 +377,7 @@
 **Funcionalidad asociada:** F010
 
 **Definición del escenario en Kraken:** 10_pageEdited.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E019)
@@ -384,6 +402,7 @@
 **Funcionalidad asociada:** F004
 
 **Definición del escenario en Kraken:** 19_postWithTag.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
 ### Escenario de prueba (E020)
@@ -404,4 +423,5 @@
 **Funcionalidad asociada:** F007
 
 **Definición del escenario en Kraken:** 15_postDeleted.feature
+
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
