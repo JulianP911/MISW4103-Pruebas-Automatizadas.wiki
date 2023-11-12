@@ -1,4 +1,4 @@
 #### Semana 5
 * [Funcionalidades bajo pruebas](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Funcionalidades-bajo-pruebas)
 * [Escenarios de pruebas](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Escenarios-de-pruebas)
-* [Pros - Contras de Kraken y Puppeteer](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Pros-Contras-de-Kraken-Puppeteer)
+* [Pros - Contras de Kraken y Puppeteer](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Pros-%E2%80%90-Contras-de-Kraken-Puppeteer)
