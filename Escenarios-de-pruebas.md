@@ -14,6 +14,8 @@
 
 **Funcionalidad asociada:** F001
 
+**Definición del escenario en Kraken:** 1_loginSuccess.feature
+
 ### Escenario de prueba (E002)
 
 **Nombre:** Como usuario administrador realizo el inicio sesión en Ghost **(caso negativo)**
@@ -28,6 +30,8 @@
 
 **Funcionalidad asociada:** F001
 
+**Definición del escenario en Kraken:** 2_loginFailure.feature
+
 ### Escenario de prueba (E003)
 
 **Nombre:** Como usuario administrador restablezco la contraseña de mi usuario **(caso negativo)**
@@ -40,6 +44,8 @@
 * Se valida el mensaje de error -> **Then**
 
 **Funcionalidad asociada:** F002
+
+**Definición del escenario en Kraken:** 3_loginForgotFailure.feature
 
 ### Escenario de prueba (E004)
 
@@ -60,6 +66,8 @@
 
 **Funcionalidad asociada:** F003
 
+**Definición del escenario en Kraken:** 12_postPublished.feature
+
 ### Escenario de prueba (E005)
 
 **Nombre:** Como usuario administrador creo un nuevo borrador de post para el sitio web **(caso positivo)**
@@ -75,6 +83,8 @@
 * Se valida que aparezca el borrador del post en el listado de posts categoría Drafts -> **Then**
 
 **Funcionalidad asociada:** F003
+
+**Definición del escenario en Kraken:** 11_postDraf.feature
 
 ### Escenario de prueba (E006)
 
@@ -97,6 +107,8 @@
 
 **Funcionalidad asociada:** F003
 
+**Definición del escenario en Kraken:** 13_postScheduled.feature
+
 ### Escenario de prueba (E007)
 
 **Nombre:** Como usuario administrador creo un nuevo tag **(caso positivo)**
@@ -116,6 +128,8 @@
 
 **Funcionalidad asociada:** F004
 
+**Definición del escenario en Kraken:** 17_tagSuccess.feature
+
 ### Escenario de prueba (E008)
 
 **Nombre:** Como usuario administrador creo un nuevo tag **(caso negativo)**
@@ -131,6 +145,8 @@
 * Se valida el mensaje de error exigiendo un nombre para el tag -> **Then**  
 
 **Funcionalidad asociada:** F004
+
+**Definición del escenario en Kraken:** 18_tagFailure.feature
 
 ### Escenario de prueba (E009)
 
@@ -151,6 +167,8 @@
 
 **Funcionalidad asociada:** F004
 
+**Definición del escenario en Kraken:** 17_tagSuccess.feature
+
 ### Escenario de prueba (E010)
 
 **Nombre:** Como usuario administrador creo un nuevo member para suscribirlo al contenido del sitio web **(caso positivo)**
@@ -169,6 +187,8 @@
 
 **Funcionalidad asociada:** F005
 
+**Definición del escenario en Kraken:** 6_memberSuccess.feature
+
 ### Escenario de prueba (E011)
 
 **Nombre:** Como usuario administrador creo un nuevo member para suscribirlo al contenido del sitio web **(caso negativo)**
@@ -185,6 +205,8 @@
 * Se valida el mensaje de error exigiendo un correo para el member -> **Then** 
 
 **Funcionalidad asociada:** F005
+
+**Definición del escenario en Kraken:** 5_memberFailure.feature
 
 ### Escenario de prueba (E012)
 
@@ -205,6 +227,8 @@
 
 **Funcionalidad asociada:** F006
 
+**Definición del escenario en Kraken:** 8_pagePublished.feature
+
 ### Escenario de prueba (E013)
 
 **Nombre:** Como usuario administrador creo un nuevo borrador de page para el sitio web **(caso positivo)**
@@ -220,6 +244,8 @@
 * Se valida que la page este en la lista de pages como drafted -> Then 
 
 **Funcionalidad asociada:** F006
+
+**Definición del escenario en Kraken:** 7_pageDraft.feature
 
 ### Escenario de prueba (E014)
 
@@ -241,6 +267,8 @@
 
 **Funcionalidad asociada:** F006
 
+**Definición del escenario en Kraken:** 9_pageScheduled.feature
+
 ### Escenario de prueba (E015)
 
 **Nombre:** Como usuario administrador edito un post creado previamente de mis borradores **(caso positivo)**
@@ -257,6 +285,8 @@
 * Se valida que el post que ha sido creado previamente se le ha modificado el titulo -> **Then**	 
 
 **Funcionalidad asociada:** F007
+
+**Definición del escenario en Kraken:** 14_postEdited.feature
 
 ### Escenario de prueba (E016)
 
@@ -275,6 +305,8 @@
 
 **Funcionalidad asociada:** F008
 
+**Definición del escenario en Kraken:** 19_tagEdited.feature
+
 ### Escenario de prueba (E017)
 
 **Nombre:** Como usuario administrador edito un member creado previamente **(caso positivo)**
@@ -292,6 +324,8 @@
 
 **Funcionalidad asociada:** F009
 
+**Definición del escenario en Kraken:** 6_memberEdited.feature
+
 ### Escenario de prueba (E018)
 
 **Nombre:** Como usuario administrador edito una page creada previamente de mis borradores **(caso positivo)**
@@ -307,6 +341,8 @@
 * Se valida que la page que ha sido creada previamente se le ha modificado el titulo -> **Then** 
 
 **Funcionalidad asociada:** F010
+
+**Definición del escenario en Kraken:** 10_pageEdited.feature
 
 ### Escenario de prueba (E019)
 
@@ -329,6 +365,8 @@
 
 **Funcionalidad asociada:** F004
 
+**Definición del escenario en Kraken:** 19_postWithTag.feature
+
 ### Escenario de prueba (E020)
 
 **Nombre:** Como usuario administrador elimino un post **(caso positivo)**
@@ -345,3 +383,5 @@
 * Se valida que el listado de posts el post que ha sido eliminado no se encuentre -> Then 
 
 **Funcionalidad asociada:** F007
+
+**Definición del escenario en Kraken:** 15_postDeleted.feature
