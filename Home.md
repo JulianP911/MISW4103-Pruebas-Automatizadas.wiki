@@ -8,3 +8,8 @@
 
 [**Pros - Contras de Kraken y Puppeteer**](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Pros-%E2%80%90-Contras-de-Kraken-Puppeteer)
 
+## Semana 5
+
+[**Funcionalidades bajo pruebas**]()
+
+[**Pros - Contras de Backstrop y Resemble**]()
