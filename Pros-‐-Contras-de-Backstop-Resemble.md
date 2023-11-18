@@ -1,4 +1,4 @@
-## Backstrop
+## Backstop
 
 ### Pros (Ventajas)
 
