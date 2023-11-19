@@ -425,3 +425,65 @@
 **Definición del escenario en Kraken:** 15_postDeleted.feature
 
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
+
+### Escenario de prueba (E021)
+
+**Nombre:** Como usuario administrador elimino una page **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de una page -> **And** 
+* Se da clic en el botón de Pages -> **When** 
+* Se selecciona la page previamente creado -> **And**
+* se da clic en el botón de Page settings -> **And** 
+* Se da clic en el botón de Delete page -> **And**
+* Se da clic en el botón de Delete de confirmación -> **And** 
+* Se valida que el listado de pages la page que ha sido eliminado no se encuentre -> Then 
+
+**Funcionalidad asociada:** F010
+
+**Definición del escenario en Kraken:** 
+
+**Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
+
+### Escenario de prueba (E022)
+
+**Nombre:** Como usuario administrador elimino un tag **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de un tag -> **And** 
+* Se da clic en el botón de Tags -> **When** 
+* Se selecciona el tag previamente creado -> **And**
+* Se da clic en el botón de Delete tag -> **And**
+* Se da clic en el botón de Delete de confirmación -> **And** 
+* Se valida que el listado de tag el tag que ha sido eliminado no se encuentre -> Then 
+
+**Funcionalidad asociada:** F008
+
+**Definición del escenario en Kraken:** 
+
+**Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
+
+### Escenario de prueba (E023)
+
+**Nombre:** Como usuario administrador elimino un member **(caso positivo)**
+
+**Pasos de ejecución:**
+
+* Se realiza el inicio de sesión con información valida -> **Given** 
+* Se realiza la creación de un member -> **And** 
+* Se da clic en el botón de Members -> **When** 
+* Se selecciona el member previamente creado -> **And**
+* Se da clic en el botón de settings member-> **And**
+* Se da clic en el botón de Delete member-> **And**
+* Se da clic en el botón de Delete de confirmación -> **And** 
+* Se valida que el listado de members el member que ha sido eliminado no se encuentre -> Then 
+
+**Funcionalidad asociada:** F009
+
+**Definición del escenario en Kraken:** 
+
+**Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
