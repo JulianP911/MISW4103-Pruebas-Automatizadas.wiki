@@ -12,6 +12,7 @@
 - Fácil transición entre un escenario y otro.
 - La curva de aprendizaje es rápida.
 - Flexibilidad en la configuración de fuentes de datos.
+- El reporte puede ser generado fácilmente en HTML.
 
 ### Contras (Desventajas)
 
