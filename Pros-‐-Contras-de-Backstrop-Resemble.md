@@ -2,7 +2,19 @@
 
 ### Pros (Ventajas)
 
+- **Comparación de imágenes con superposición:** Backstop permite una comparación visual eficiente al sobreponer imágenes: reference y test, lo que facilita la identificación de diferencias visuales entre las versiones comparadas. Asimismo, permite interactuar con las imágenes de forma que se pueda conocer en detalle cada cambio evidenciado.
+
+- **Generación del reporte:** La herramienta después de cada ejecución genera un reporte completo donde se puede evidenciar aspectos como la comparación de imágenes entre reference y test, el porcentaje de diferencia existente, el tamaño de pantalla sobre el que se realiza la comparación, filtrar por escenarios de prueba, entre otras.
+
 ### Contras (Desventajas)
+
+- **Configuración:** Requiere conocimiento previo la configuración de la herramienta debido a que se debe utilizar nomenclatura especial en el nombrado de imágenes tanto de referencia como test para que a la hora de configuración del archivo backstop.json este se ejecute de forma correcta en las carpetas definidas. Asimismo, se requiere conocer de forma clara el ajuste del view port para que las imágenes comparadas se evaluadas al mismo nivel.
+
+- **Curva de aprendizaje lenta:** Toma tiempo y dedicación el poder entender la herramienta a nivel de configuración y ejecución al ser usada por primera vez. Asimismo, la documentación no es del todo completa y omite aspectos importantes.
+
+- **Personalización del reporte:** La personalización del reporte generado puede ser complicado dado que este genera una gran cantidad de archivos JavaScript que tiene varias funcionalidades que a la hora de modificar no es tan fácil y requiere de conocimiento de la estructura utilizada.
+
+- **Tiempo de ejecución:** Se puedo evidenciar que a medida que se evalúan un ayor número de imágenes aumenta proporcionalmente el tiempo de ejecución lo cual puede llegar a ser un aspecto importante a considerar en proyectos medianos o grandes.
 
 ## Resemble
 
