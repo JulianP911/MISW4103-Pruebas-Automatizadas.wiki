@@ -443,7 +443,7 @@
 
 **Funcionalidad asociada:** F010
 
-**Definición del escenario en Kraken:** 19_pageDeleted.feature
+**Definición del escenario en Kraken:** 20_pageDeleted.feature
 
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
@@ -463,7 +463,7 @@
 
 **Funcionalidad asociada:** F008
 
-**Definición del escenario en Kraken:** 20_tagDeleted.feature
+**Definición del escenario en Kraken:** 21_tagDeleted.feature
 
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
 
@@ -484,6 +484,6 @@
 
 **Funcionalidad asociada:** F009
 
-**Definición del escenario en Kraken:** 21_memberDeleted.feature
+**Definición del escenario en Kraken:** 22_memberDeleted.feature
 
 **Definición del escenario en Puppeteer:** Este escenario esta documentado en el archivo fuente corresponde a una función definida.
