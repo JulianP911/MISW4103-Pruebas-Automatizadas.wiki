@@ -1,6 +1,6 @@
 En base a los objetivos planteados para la semana 7 entorno a la generación de datos para pruebas automatizadas, se detalla a continuación las estrategias utilizadas para cada herramienta con el fin de comprender como fueron aplicadas a los escenarios de pruebas definidos (124 escenarios). 
 
-**Importante:** Se recomienda revisar la página donde están listado los escenarios correspondientemente.
+**Importante:** Se recomienda revisar la página donde están listado los escenarios correspondientemente con su respectiva estrategia de generación de datos.
 
 ## Kraken
 
@@ -46,6 +46,10 @@ Para la estrategia de generación de datos (pseudo) aleatorio dinámico, se creo
 
 ### Escenario aleatorio
 
-Para la estrategia de generación de datos aleatorio, se utilizo la librería de faker 
+Para la estrategia de generación de datos aleatorio, se utilizo la librería de faker la cuál permite generar datos aleatorios de cualquier tipo ya se sea un palabra, un párrafo, un dato categórico, un número, entre otras. Para los escenarios donde se utilizó este tipo de generación de datos se realizaron diferentes configuraciones para ser lo más asertivos con la realidad del dato que puede ser utilizado en los campos en base al contexto. A continuación, se muestra un ejemplo de como se realiza el uso de la librería para un paso dentro de un escenario:
+
+* **Paso donde se utiliza un dato aleatorio con la librería faker:**
+
+<img width="400" alt="Screenshot 2023-11-25 at 6 58 53 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60160654/242908d0-4601-4abb-92b4-fdd16f0d5e2c">
 
 ## Puppeteer
