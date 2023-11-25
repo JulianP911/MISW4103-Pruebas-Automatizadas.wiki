@@ -20,4 +20,4 @@
 
 ## Semana 7
 
-[**Generación de los 120 escenarios**](https://uniandes-my.sharepoint.com/:x:/g/personal/lh_cabra_uniandes_edu_co/ETrkXi8y5LZAg9Hm_3GyNvcBe8BhsxmjhzB5zgaV8Miemw?e=wjcQ64)
+[**Generación de los 124 escenarios**](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Generaci%C3%B3n-124-escenarios)
