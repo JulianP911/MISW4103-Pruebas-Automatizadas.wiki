@@ -9,3 +9,4 @@
 * [Video](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Video)
 #### Semana 7
 * [Generación escenarios](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Generaci%C3%B3n-124-escenarios)
+* [Estrategia de generación de datos](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Estrategia-de-generaci%C3%B3n-de-datos)
