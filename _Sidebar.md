@@ -8,4 +8,4 @@
 * [Pros - Contras de Backstop y Resemble](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Pros-%E2%80%90-Contras-de-Backstrop-Resemble)
 * [Video](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Video)
 #### Semana 7
-* [Gneración escenarios] (https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Generaci%C3%B3n-124-escenarios)
+* [Generación escenarios](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Generaci%C3%B3n-124-escenarios)
