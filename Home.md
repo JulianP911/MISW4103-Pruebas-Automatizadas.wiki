@@ -21,3 +21,4 @@
 ## Semana 7
 
 [**Generación de los 124 escenarios**](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Generaci%C3%B3n-124-escenarios)
+[**Estrategia de generación de datos**](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Estrategia-de-generación-de-datos)
