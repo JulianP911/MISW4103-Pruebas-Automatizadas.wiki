@@ -1,7 +1,7 @@
 A continuación se presenta la descripción de como fueron generados los escenarios implementados, para una mejor visualización ingresar al excel: [Escenarios de prueba](https://uniandes-my.sharepoint.com/:x:/r/personal/lh_cabra_uniandes_edu_co/Documents/Escenarios%20pruebas.xlsx?d=w2f5ee43ae43240b683d1e6ff71b236f7&csf=1&web=1&e=GkvBIo)
 
 Para cada uno de los casos los pasos correspondientes de Given When Then se encuentran en la documentación de cada escenario dentro del código (Pupeteer) y en la estructura del código (Kraken).
-
+Las estrategías utilizadas se encuentran detalladas en : [**Estrategia de generación de datos**](https://github.com/JulianP911/Pruebas-Automatizadas/wiki/Estrategia-de-generaci%C3%B3n-de-datos)
 |ID|Escenario|Datos|Método de generación de datos|P/N|
 |:----|:----|:----|:----|:----|
 |1|Como usuario administrador creo un nuevo post para publicarlo en el sitio web|Título y descripción correctos|Mockaroo (API) - Pseudo aleatorio|Positivo|
