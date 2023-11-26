@@ -101,9 +101,9 @@ Para cada uno de los casos los pasos correspondientes a Given When Then se encue
 |95| |Campos muy largos (15000 caracteres)|Mokaroo|Negativo|
 |96| |Campos solo con caracteres especiales|Mokaroo|Negativo|
 |97| |Campos vacios|Mokaroo|Negativo|
-|98|Como usuario administrador edito la información de mi perfil|Ubicación, sitio web, facebook y bio validas|Mokaroo|Positivo|
+|98|Como usuario administrador edito la información de mi perfil|Ubicación, sitio web, facebook y bio validos|Mokaroo|Positivo|
 |99| |Sin ubicación ni sitio web pero con facebook y bio valores|Mokaroo|Positivo|
-|100| |Nombre, email, slug y ubicación invalidas|Mokaroo|Negativo|
+|100| |Ubicación, sitio web, facebook y bio invalidos|Mokaroo|Negativo|
 |101| |Campos muy largos (15000 caracteres)|Mokaroo|Negativo|
 |102| |Campos solo con caracteres especiales|Mokaroo|Negativo|
 |103| |Campos vacios|Mokaroo|Negativo|
