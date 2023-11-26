@@ -53,3 +53,54 @@ Para la estrategia de generación de datos aleatorio, se utilizo la librería de
 <img width="400" alt="Screenshot 2023-11-25 at 6 58 53 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60160654/242908d0-4601-4abb-92b4-fdd16f0d5e2c">
 
 ## Puppeteer
+
+Para la herramienta de Puppeteer se aplicaron las tres estrategias para la generación de datos en la siguiente proporción:
+
+* **Pool de datos a-priori:** 32 escenarios
+* **Pool de datos (pseudo) aleatorio dinámico:** 11 escenarios
+* **Escenario aleatorio:** 18 escenarios
+
+
+Para la generación de datos se creo una clase <code>valueGenerator.js</code> la cual contiene todos los metodos para la generación de datos, por lo que si en el escenario se necesita un dato se llama al metodo correspondiente de esta clase y allí se genera dependiendo de la estrategía utilizada para el caso.
+
+### Pool de datos a-priori
+Los datos para esta estrategía se componen de los datos definidos en código y los que se leen de archivos CSV (generados con mokaroo). Con base a lo anterior, por cada paso donde se requiere un dato a-prior este llama al método correspondiente de la clase [ValueGenerator](https://github.com/JulianP911/Pruebas-Automatizadas/blob/main/Semana%207/PuppeteerGhost5-71/PuppeteerTester/valueGenerator.js) donde se retorna el valor que está definido en el código o lo lee de su CSV correspondiente. A continuación, se muestra un ejemplo de como es consultado el valor en un paso:
+
+* **Muestra de los datos:**
+<img width="400" alt="Screenshot 2023-11-25 at 6 26 38 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/be5e2dc3-8c56-4cb3-ad9d-94c5d697956b">
+
+[Ejemplo archivo CSV](https://github.com/JulianP911/Pruebas-Automatizadas/blob/main/Semana%207/PuppeteerGhost5-71/PuppeteerTester/mockarooCSV/carList.csv)
+* **Consumo de los datos a-priori en un paso:**
+<img width="400" alt="Screenshot 2023-11-25 at 6 26 38 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/07c0d701-b546-4f97-b95a-312c0475872f">
+
+
+### Pool de datos (pseudo) aleatorio dinámico
+
+Para la estrategia de generación de datos (pseudo) aleatorio dinámico, se crearon en Mockaroo cuatro esquemas: Title_description, Title_description, Title_description_blank_title, Title_description_blank_title_edit, Title_description_blank_title,  con sus respectivos atributos necesarios para los escenarios definidos. Una vez teniendo los esquemas, se crearon los endpoints necesarios para el consumo de los datos dinámicos mediante la opción de mocks api obteniendo: GET /title_description.json, GET /title_description_edit.json, GET /title_description_blank_title_edit.json y GET /title_description_blank_title.json. Teniendo este acondicionamiento listo de generación de datos (pseudo) aleatorio dinámico, se definió en el archivo <code>valueGenerator.js</code> una función <code>generateDataAPI(url)</code> la cual consume el endpoint necesario entorno al escenario. A continuación, se muestra un ejemplo de como se obtiene los datos dinámicos y como son consumidos en los pasos de un escenario:
+
+* **Esquemas definidos en Mockaroo:**
+
+<img width="300" alt="Screenshot 2023-11-25 at 6 26 38 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/ec190e16-91ff-4d77-8b8d-74be42cf4d58">
+
+* **Endpoints definidos en Mocakaroo:**
+
+<img width="300" alt="Screenshot 2023-11-25 at 6 26 38 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/2abea78d-bcea-48de-b5cf-a91d877f4b46">
+
+* **Función para consumir el servicio en base al esquema requerido en el escenario:**
+
+<img width="300" alt="Screenshot 2023-11-25 at 6 44 36 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/52a5ed74-b6b4-4be4-94e0-c8135dab4333">
+<img width="300" alt="Screenshot 2023-11-25 at 6 45 06 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/5c5cbd7b-88b4-40ac-81d5-34654f3b0042">
+
+
+* **Paso donde se utiliza el dato dinámico:**
+
+<img width="400" alt="Screenshot 2023-11-25 at 6 46 11 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/a12cb425-e798-466b-a569-f02158b13740">
+
+### Escenario aleatorio
+
+Para la estrategia de generación de datos aleatorio, se utilizo la librería de faker la cuál permite generar datos aleatorios de cualquier tipo. Para los escenarios donde se utilizó este tipo de generación de datos se realizaron diferentes configuraciones para ser lo más asertivos con la realidad del dato que puede ser utilizado en los campos con base al contexto. A continuación, se muestra un ejemplo de como se realiza el uso de la librería dentro de <code>ValueGenerator</code>:
+
+* **Paso donde se utiliza un dato aleatorio con la librería faker:**
+
+<img width="400" alt="Screenshot 2023-11-25 at 6 58 53 PM" src="https://github.com/JulianP911/Pruebas-Automatizadas/assets/60227230/cef7b818-0f5d-438c-91a4-dde3c22bf20d">
+
